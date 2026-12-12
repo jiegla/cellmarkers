@@ -12,6 +12,10 @@
 
 > **重要**：当前 Excel 未提供论文、PMID/DOI、测序队列和组织背景；这是一份**待验证的用户整理参考表**，不是已验证的泛癌 marker 数据库。某些 marker 表示状态而非独立谱系；应结合 DotPlot、FeaturePlot、差异基因和样本来源审计。
 
+## 人类基因集
+
+[Hernández-Verdin 等，Cancer Cell 2026，GABA 与 TLS](data/human/reference/gene_sets/Hernandez_Verdin_CancerCell_2026/) 收录补充表 S16 的 32 个非空基因集，涵盖 GABA 合成、受体、转运与分泌、TLS、免疫、基质及神经相关特征。可下载 [GMT](data/human/reference/gene_sets/Hernandez_Verdin_CancerCell_2026/gene_sets.gmt) 或查看 [基因集目录](data/human/reference/gene_sets/Hernandez_Verdin_CancerCell_2026/gene_sets.csv)。原表中的 Cytolytic activity 列为空，已在目录中标记。
+
 ## 目录
 
 ```text
